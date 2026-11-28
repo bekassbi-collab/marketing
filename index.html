@@ -88,14 +88,16 @@
   </style>
   <!-- Meta Pixel Code -->
   <script>
+  window.startMetaPixel=function(){
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   let pixelEnabled=true;try{const s=new URLSearchParams(location.search);if(s.has('no_pixel'))localStorage.setItem('disable_meta_pixel','1');if(s.has('pixel_on'))localStorage.removeItem('disable_meta_pixel');pixelEnabled=localStorage.getItem('disable_meta_pixel')!=='1'}catch(e){}
   if(pixelEnabled){fbq('init','3165355223656540');fbq('track','PageView');try{const p=new URLSearchParams(location.search);if(!localStorage.getItem('meta_unique_visitor')){fbq('trackCustom','UniqueVisitor');localStorage.setItem('meta_unique_visitor','1')}const source=p.get('utm_source')||'';if(p.has('fbclid')||/facebook|instagram|meta/i.test(source)){fbq('trackCustom','AdLandingView',{utm_source:source||'meta'})}}catch(e){}}
+  };
   </script>
   <!-- End Meta Pixel Code -->
+  <script defer src="assets/marketing-pixel.js"></script>
 </head>
 <body>
-  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=3165355223656540&ev=PageView&noscript=1"></noscript>
   <div class="noise-layer" aria-hidden="true"></div>
   <div class="lights" aria-hidden="true"><i class="light one"></i><i class="light two"></i><i class="light three"></i></div>
   <header class="nav"><div class="wrap nav-in"><a class="brand" href="#top">Бексултан Ахметкали<small>Performance-маркетолог</small></a></div></header>
